@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Privacy Policy | WhatsApp Chat to PDF Converter</title>
+  <title>Privacy Policy | Chat to PDF Converter</title>
 
   <link rel="icon" type="image/png" href="assets/icon.png" />
 
@@ -22,11 +22,13 @@
       --text-muted: #A8A2B8;
       --border-color: rgba(124, 77, 255, 0.15);
     }
+    * { box-sizing: border-box; }
     body {
       background: var(--bg-dark);
       color: var(--text-main);
       font-family: 'Nunito', sans-serif;
       line-height: 1.7;
+      margin: 0;
       padding: 60px 20px;
     }
     .container {
@@ -36,13 +38,15 @@
       border: 1px solid var(--border-color);
       border-radius: 24px;
       padding: 50px;
+      overflow-wrap: break-word;
     }
     h1 {
       font-family: 'Space Grotesk', sans-serif;
       font-size: 2.5rem;
-      margin-bottom: 10px;
+      margin: 0 0 10px;
       background: var(--accent-gradient);
       -webkit-background-clip: text;
+      background-clip: text;
       -webkit-text-fill-color: transparent;
     }
     .updated {
@@ -57,10 +61,18 @@
       margin-bottom: 10px;
       color: var(--primary-cyan);
     }
-    p {
-      color: var(--text-muted);
-      margin-bottom: 15px;
+    h3 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.05rem;
+      margin: 24px 0 6px;
+      color: var(--text-main);
     }
+    p, li { color: var(--text-muted); }
+    p { margin: 0 0 15px; }
+    ul { margin: 0 0 15px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text-main); }
+    a { color: var(--primary-cyan); }
     footer {
       margin-top: 50px;
       padding-top: 20px;
@@ -69,73 +81,177 @@
       font-size: 0.85rem;
       text-align: center;
     }
+    @media (max-width: 600px) {
+      body { padding: 20px 12px; }
+      .container { padding: 28px 20px; }
+      h1 { font-size: 2rem; }
+    }
   </style>
 </head>
 
 <body>
 <div class="container">
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 21 February 2026</p>
+<p class="updated">Last updated: 23 December 2026</p>
 
 <p>
-This Privacy Policy applies to the mobile application
-<strong>“WhatsApp Chat to PDF Converter”</strong>, developed by
-<strong>Team Hazelnut</strong> ("we", "our", or "us").
+This Privacy Policy applies to the Android app <strong>Chat to PDF Converter</strong>
+(previously called “WhatsApp Chat to PDF Converter”), developed by
+<strong>Team Hazelnut</strong> (“we”, “our” or “us”). The app is independent and is not affiliated with WhatsApp.
+</p>
+
+<h2>In Short</h2>
+<ul>
+  <li>Your chats, photos and PDFs are processed on your phone. We never upload them.</li>
+  <li>You don’t need an account, and we don’t ask for your name, email address or phone number.</li>
+  <li>The free version shows ads from Google, which uses device identifiers to provide them.</li>
+  <li>We use Google Firebase for usage statistics and crash reports. In the European Economic Area (EEA), the UK and Switzerland, these run only if you agree.</li>
+</ul>
+
+<h2>Your Chats and Files</h2>
+<p>
+When you open or share an exported chat with the app, it reads the messages and photos on your phone and creates the PDF there.
+We do not receive your messages, contact names, phone numbers, photos, file names or PDFs.
+The one exception is an error message in older versions, explained under “Older Versions of the App”.
+</p>
+<p>
+While it works, the app keeps temporary copies in its private storage on your phone. Android may remove them when it needs space.
+You can delete them at any time by clearing the app’s cache in Android settings, or by uninstalling the app.
+</p>
+<p>
+A PDF leaves your phone only when you choose to share or save it somewhere else. The app or service you choose then handles it under its own privacy policy.
 </p>
 
 <h2>Information We Collect</h2>
+
+<h3>Usage statistics (Google Analytics for Firebase)</h3>
+<ul>
+  <li>What you do in the app, such as importing a chat, opening the preview, exporting or sharing a PDF, viewing the Pro screen, or watching a video ad</li>
+  <li>Choices such as the PDF style, whether photos were included and how many PDFs were made</li>
+  <li>The size of a chat as a rough range, such as “100 to 999 messages”, never its content</li>
+  <li>The app language and whether you use the free or Pro version</li>
+  <li>Information that Google Analytics collects by itself, such as device model, Android version, app version, approximate location (such as country), when and how often you use the app, where the app was installed from, an app installation ID and the Android advertising ID</li>
+</ul>
+
+<h3>Crash reports (Firebase Crashlytics)</h3>
+<ul>
+  <li>The type of error and where in the app’s code it happened</li>
+  <li>Device model, Android version, app version and the state of the device at that time</li>
+  <li>Installation IDs that show how many users a crash affects</li>
+</ul>
+<p>For errors in the app’s own code, we leave out the error message, because it could contain a file name or part of a chat.</p>
+
+<h3>Advertising (Google AdMob, free version only)</h3>
+<ul>
+  <li>The Android advertising ID and similar device identifiers</li>
+  <li>Your IP address, which can be used to estimate your general location</li>
+  <li>How you interact with ads, such as views and taps</li>
+  <li>Diagnostic information about how the app and ads perform</li>
+</ul>
+
+<h3>Purchases (Google Play and RevenueCat)</h3>
+<ul>
+  <li>Your Pro purchase, its date and its status</li>
+  <li>A random user ID that links the purchase to your installation</li>
+  <li>Technical details such as app version, device type and country</li>
+</ul>
+<p>Google Play processes your payment. We never receive your card or bank details.</p>
+
+<h3>Fonts (Google Fonts)</h3>
 <p>
-The app itself does not collect or store personal files, chat content, or converted PDFs.
-All chat conversion features operate locally on your device.
+The app may download the fonts for its screens from Google. As with any download, Google receives your IP address. Nothing about your chats is sent.
 </p>
 
+<h3>Messages you send us</h3>
+<p>If you email us, we receive your email address and whatever you write. Please don’t send us private chats.</p>
+
+<h2>Older Versions of the App</h2>
 <p>
-However, the app may automatically collect limited technical data through third-party services used to operate the app, such as:
-</p>
-<p>
-• Device information (model, OS version)<br>
-• App performance data<br>
-• Crash logs and diagnostics<br>
-• Advertising identifiers (such as Android Advertising ID)
+Older versions did not use Firebase. Instead, they sent limited usage information to a database we host with Supabase:
+a device label made from the phone’s brand and model, the number of exports, the number of messages in a chat, and events such as an import or export.
+They did not send messages or photos. If an import failed, they also sent the technical error message, which could include the name of the file being opened.
+Newer versions no longer send this information, so we recommend updating the app.
 </p>
 
 <h2>How We Use Information</h2>
-<p>Collected data may be used for:</p>
+<ul>
+  <li>To provide the app and keep Pro available to people who bought it</li>
+  <li>To find and fix crashes and errors</li>
+  <li>To understand which features are used and improve the app</li>
+  <li>To show ads in the free version, measure them and prevent ad fraud</li>
+  <li>To answer your messages</li>
+</ul>
 <p>
-• Providing and maintaining app functionality<br>
-• Improving performance and stability<br>
-• Analytics and usage insights<br>
-• Showing advertisements<br>
-• Preventing fraud or abuse
+We do not use your chats for any of these purposes. We have switched off the use of our usage statistics for personalised ads.
+</p>
+<p>
+Where the law requires a legal basis, we rely on your <strong>consent</strong> for usage statistics, crash reports and ads that need it;
+on our <strong>contract</strong> with you to provide purchases; and on our <strong>legitimate interests</strong> to keep the app working and secure and to answer messages.
 </p>
 
-<h2>Advertising</h2>
+<h2>Who We Share Information With</h2>
+<p>The app uses these companies, which receive the information described above:</p>
+<ul>
+  <li><strong>Google</strong> (AdMob, Firebase, Google Play and Google Fonts):
+    <a href="https://policies.google.com/privacy">Privacy Policy</a> and
+    <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a></li>
+  <li><strong>RevenueCat</strong> (purchase management):
+    <a href="https://www.revenuecat.com/privacy">Privacy Policy</a></li>
+  <li><strong>Supabase</strong> (database, older versions only):
+    <a href="https://supabase.com/privacy">Privacy Policy</a></li>
+</ul>
 <p>
-This app displays ads provided by third-party advertising partners. These partners may use advertising identifiers and device information to show relevant ads and measure ad performance.
+Google’s advertising partners may also receive information to show and measure ads. Where Google’s consent message appears, it lists them.
+We may also disclose information if the law requires it.
+</p>
+<p>
+We do not sell your information for money. Under some US state laws, however, sharing identifiers for personalised ads may count as a “sale” or “sharing”. You can opt out as described below.
 </p>
 
+<h2>Your Choices</h2>
+<ul>
+  <li><strong>In the EEA, the UK and Switzerland:</strong> the app asks for your choice before showing ads. Usage statistics and crash reports stay off unless you agree. You can change your mind at any time with <strong>Your privacy choices</strong> on the app’s home screen.</li>
+  <li><strong>In US states with privacy laws:</strong> where the button is shown, use <strong>Your privacy choices</strong> on the home screen to opt out of the sale or sharing of your information for ads.</li>
+  <li><strong>Everywhere:</strong> you can delete or reset your advertising ID in your phone’s settings, usually under Google &gt; Ads or Privacy &gt; Ads.</li>
+  <li><strong>Pro:</strong> the Pro version shows no ads.</li>
+  <li><strong>Uninstalling</strong> the app stops all collection and deletes its files from your phone.</li>
+</ul>
+
+<h2>How Long We Keep Information</h2>
+<ul>
+  <li><strong>Usage statistics:</strong> information linked to a device identifier is kept for up to 14 months. Summary reports that don’t identify a device may be kept longer.</li>
+  <li><strong>Crash reports:</strong> 90 days, after which Google begins deleting them.</li>
+  <li><strong>Purchase records:</strong> for as long as needed to provide Pro and meet legal duties.</li>
+  <li><strong>Advertising information:</strong> Google keeps it as described in its own policy.</li>
+  <li><strong>Information from older versions:</strong> until we no longer need it to understand past use of the app.</li>
+  <li><strong>Emails:</strong> for as long as needed to deal with your question.</li>
+</ul>
+
+<h2>Your Rights and Deletion Requests</h2>
 <p>
-You can reset or disable your device’s advertising ID anytime from your device settings.
+Depending on where you live, you may have the right to access, correct, delete or receive a copy of your information, to object to or limit its use, and to withdraw your consent.
+To make a request, email us at the address below. You won’t be treated differently for doing so.
+</p>
+<p>
+We don’t know who you are from the information we hold, so we may ask for details that help us find it, such as a Google Play order number.
+Sometimes we may not be able to match information to you. You can also complain to your local data protection authority.
 </p>
 
-<h2>Third-Party Services</h2>
+<h2>Security and International Transfers</h2>
 <p>
-The app may use trusted third-party services that collect information in accordance with their own privacy policies. These services help us operate the app, analyze usage, and serve advertisements.
+Information sent to Google and RevenueCat is encrypted on its way. No system is perfectly secure, but keeping your chats on your phone means we have none to lose.
 </p>
-
-<h2>Payments</h2>
 <p>
-Any purchases are processed securely through the app store provider. We do not receive or store your payment details.
+These companies may process information in countries other than yours, including the United States. Their privacy policies explain the safeguards they use.
 </p>
-
-<h2>Data Security</h2>
 <p>
-We implement reasonable safeguards to protect app data and ensure secure operation. Since chat files are processed locally, they are not transmitted to our servers.
+If you use Android’s backup, your phone may save the app’s settings to your own Google account. We can’t access that backup.
 </p>
 
 <h2>Children’s Privacy</h2>
 <p>
-This app is not intended for children under 13. We do not knowingly collect personal data from children.
+The app is not intended for children under 13, or under the minimum age for consent in your country. We do not knowingly collect personal data from children.
+If you believe a child has given us information, contact us and we will delete it.
 </p>
 
 <h2>Changes to This Policy</h2>
@@ -145,8 +261,8 @@ We may update this Privacy Policy from time to time. Updates will be posted on t
 
 <h2>Contact</h2>
 <p>
-If you have questions or concerns about this Privacy Policy, contact us at:<br>
-<strong>fromteamhazelnut@gmail.com</strong>
+If you have questions, concerns or a request about your information, contact Team Hazelnut at:<br>
+<strong><a href="mailto:fromteamhazelnut@gmail.com">fromteamhazelnut@gmail.com</a></strong>
 </p>
 
 <footer>
